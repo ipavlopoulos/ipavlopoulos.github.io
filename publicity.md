@@ -4,6 +4,10 @@ layout: default
 permalink: /publicity/
 ---
 
+* Εργαλείο AI «διάβασε» 88.000 ομιλίες της Βουλής για τα Τέμπη — Wired, November 2026
+  > Our work [CART: Clustering-based Analysis of Recurring narratives for Taxonomy construction](https://arxiv.org/html/2611.30993v1) was covered by Wired.
+
+
 * Artificial intelligence in education — OPA News, October 2026
   > My article [«Τεχνητή νοημοσύνη στην εκπαίδευση: Αντικαταστάτης ή Βοηθός;» (in Greek)](https://www.aueb.gr/el/opanews/tehniti-noimosyni-stin-ekpaideysi), published in issue 64 of OPA News.
 
